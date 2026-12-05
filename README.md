@@ -9,7 +9,7 @@ OpenCore EFI for the **Acer Aspire E5-575** with an **Intel Core i3-6100U (6th G
 
 ## macOS Compatibility
 
-- **Tested**: macOS Monterey and newer
+- **Tested**: macOS Monterey through macOS 26 Tahoe
 
 ## Known Issues
 
